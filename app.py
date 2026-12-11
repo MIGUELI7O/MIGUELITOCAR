@@ -32,7 +32,7 @@ if not SUPABASE_URL or not SUPABASE_KEY:
 
 
 @st.cache_resource
-def init_supabase()[cite: 1]:
+def init_supabase():
     return create_client(SUPABASE_URL, SUPABASE_KEY)
 
 
